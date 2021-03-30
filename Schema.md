@@ -19,10 +19,10 @@
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | `id`         | integer   | not null, primary key     |
-| `name`       | string    | not null, indexed |
+| `name`       | string    | not null, indexed.        |
 | `address`    | string    | not null                  |
 | `rating`     | real      | not null                  |
-| `website`    | string    | not null|
+| `website`    | string    |                           |
 | `hours`      | string    | not null                  |
 | `category`   | string    | not null                  |
 | `tags`       | string    | not null                  |
