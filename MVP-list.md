@@ -19,7 +19,7 @@ Kelp is a nautical themed review website cloned from Yelp where users can submit
 ### 4. Reviews/ratings (04/12/2021, 2 days)
 * Reviews on business pages display the rating and description submitted by the author
 * Reviews may contain photos taken by the user
-* Reviews can be edited or updated by the author
+* Reviews can be edited, updated, and deleted by the author
 * Reviews can be shared through a url 
 * Reviews can be sorted by review information such as date submitted and rating
 * Reviews can be searched by key words within the review body
