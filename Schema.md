@@ -23,7 +23,7 @@
 | `address`    | string    | not null                  |
 | `rating`     | real      | not null                  |
 | `website`    | string    |                           |
-| `hours`      | string    | not null                  |
+| `hours`      | string    |                           |
 | `category`   | string    | not null                  |
 | `tags`       | string    | not null                  |
 | `created_at` | datetime  | not null                  |
