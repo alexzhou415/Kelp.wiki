@@ -1,0 +1,33 @@
+# Frontend Routes
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/businesses/:businessId`
+  * `BusinessShow`
+  * `PhotoIndex`
+    * `PhotoIndexItem`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+* `/businesses/:businessId/reviews/new`
+  * `ReviewForm`
+* `/businesses/:businessId/reviews/reviewId/edit`
+  * `ReviewForm`
+* `/businesses/:businessId/photos`
+  * `PhotoIndex`
+    * `PhotoIndexItem`
+* `/photos/photoId`
+  * `PhotoShow`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `ReviewIndex`
+   *  `ReviewIndexItem`
+* `/users/:userId/photos`
+ *  `PhotoIndex`
+    * `PhotoIndexItem`
+* `/search`
+  * `SearchComponent`
+  * `BusinessIndex`
+    * `BusinessIndexItem`
