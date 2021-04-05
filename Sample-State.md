@@ -24,6 +24,8 @@
         rating: 4.6,
         website: "krustykrab.net",
         category: "Restaurant",
+        tagIds: [7],
+        reviewIds: [5],
       },
       4: {
         id: 4,
@@ -33,6 +35,8 @@
         rating: 1.2,
         website: "whatstheformula.onion",
         category: "Restaurant",
+        tagIds: [8],
+        reviewIds: [6],
       }
     },
     reviews: {
@@ -59,18 +63,6 @@
       8: {
         id: 8,
         name: "Chum",
-      }
-    },
-    businessTags: {
-      9: {
-        id: 9,
-        tagId: 7,
-        businessId: 3,
-      },
-      10: {
-        id: 10,
-        tagId: 8,
-        businessId: 4,
       }
     }
   },
