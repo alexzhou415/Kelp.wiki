@@ -1,6 +1,7 @@
 # Frontend Routes
 * `/`
-  * `Splash`
+  * `BusinessIndex`
+    * `BusinessIndexItem`
 * `/login`
   * `SessionForm`
 * `/signup`
