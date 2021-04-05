@@ -21,7 +21,6 @@
 * `DELETE /api/businesses/:id` - removes a business
 
 ### `reviews`
-* `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
 * `GET /api/reviews/:id` - returns review
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - edits a review
