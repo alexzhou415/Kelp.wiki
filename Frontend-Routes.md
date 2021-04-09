@@ -24,7 +24,7 @@
 * `/users/:userId`
   * `ProfileComponent`
   * `ReviewIndex`
-   *  `ReviewIndexItem`
+    *  `ReviewIndexItem`
 * `/users/:userId/photos`
  *  `PhotoIndex`
     * `PhotoIndexItem`
